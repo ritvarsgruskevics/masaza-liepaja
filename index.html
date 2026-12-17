@@ -37,8 +37,8 @@
         "addressLocality": "Liepāja",
         "addressCountry": "LV"
       },
-      "openingHours": "Mo-Fr 10:30-18:00",
-      "priceRange": "50€/h",
+      "openingHours": ["Mo,Tu,Th 10:00-17:30", "We 10:00-19:00", "Fr 10:00-16:00", "Sa 10:00-12:00"],
+      "priceRange": "50€/h (no 01.01.2027 — 55€/h)",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Masāžas pakalpojumi",
@@ -159,6 +159,7 @@
 
         .service-card:hover { transform: translateY(-5px); border-color: #d4af37; }
         .price { font-size: 1.8rem; font-weight: bold; color: #d4af37; margin: 1rem 0 0.5rem; }
+        .price-next { font-size: 0.85rem; color: #9aa0a6; margin: 0 0 0.5rem; }
 
         .info-row {
             display: flex;
@@ -1183,21 +1184,43 @@
                 <h3>Klīniskā / ārstnieciskā masāža</h3>
                 <p>Mērķtiecīga muskuļu sasprindzinājuma, sāpju un disfunkciju mazināšanai. Piemērots muguras, kakla, jostas vai locītavu problēmām.</p>
                 <div class="price">50 € / h</div>
+                <div class="price-next">No 2027. gada 1. janvāra — 55 € / h</div>
             </div>
             <div class="service-card">
                 <h3>Relaksējošā masāža</h3>
                 <p>Viegla, plūstoša masāža, kas nomierina nervu sistēmu, mazina stresu un uzlabo miegu.</p>
                 <div class="price">50 € / h</div>
+                <div class="price-next">No 2027. gada 1. janvāra — 55 € / h</div>
             </div>
             <div class="service-card">
                 <h3>Klasiskā masāža</h3>
                 <p>Tradicionālie paņēmieni – berzēšana, mīcīšana, vibrācija – visam ķermenim. Uzlabo asinsriti un vielmaiņu.</p>
                 <div class="price">50 € / h</div>
+                <div class="price-next">No 2027. gada 1. janvāra — 55 € / h</div>
             </div>
             <div class="service-card">
                 <h3>Grūtnieču masāža</h3>
                 <p>Specializēta masāža grūtniecēm — mazina muguras sāpes, tūsku un uzlabo vispārējo pašsajūtu grūtniecības laikā.</p>
                 <div class="price">50 € / h</div>
+                <div class="price-next">No 2027. gada 1. janvāra — 55 € / h</div>
+            </div>
+            <div class="service-card">
+                <h3>Sporta masāža</h3>
+                <p>Sagatavošanās slodzei un atjaunošanās pēc treniņiem vai sacensībām. Palīdz mazināt muskuļu nogurumu.</p>
+                <div class="price">50 € / h</div>
+                <div class="price-next">No 2027. gada 1. janvāra — 55 € / h</div>
+            </div>
+            <div class="service-card">
+                <h3>Pēdu masāža</h3>
+                <p>Nogurušām kājām, stāvošam darbam un relaksācijai. Palīdz atslābināt pēdas un apakšstilbus.</p>
+                <div class="price">50 € / h</div>
+                <div class="price-next">No 2027. gada 1. janvāra — 55 € / h</div>
+            </div>
+            <div class="service-card">
+                <h3>Ajūrvēdas champi galvas masāža</h3>
+                <p>Galvas, kakla un plecu atslābināšanai, stresa mazināšanai. Rūpes par sevi un laiks atpūtai.</p>
+                <div class="price">50 € / h</div>
+                <div class="price-next">No 2027. gada 1. janvāra — 55 € / h</div>
             </div>
             <div class="service-card">
                 <h3>Kinezioteipošana</h3>
@@ -1205,7 +1228,7 @@
                 <div class="price">Pēc vienošanās</div>
             </div>
         </div>
-        <p style="margin-top:1rem;">* Ilgums no 30 līdz 90 minūtēm – cena tiek aprēķināta proporcionāli stundai.</p>
+        <p style="margin-top:1rem;">* Ilgums no 30 līdz 120 minūtēm – cena tiek aprēķināta proporcionāli stundai. Dienā pieņemu ne vairāk kā 7 klientus, tāpēc pierakstieties laicīgi.</p>
     </section>
 
     <!-- INFO -->
@@ -1214,8 +1237,12 @@
         <div class="info-row">
             <div class="info-block">
                 <h3>🕒 Darba laiks</h3>
-                <p>Pirmdiena – Piektdiena<br><strong>10:30 – 18:00</strong></p>
-                <p>Brīvdienās – pēc iepriekšēja pieraksta.</p>
+                <p>Pirmdiena, otrdiena, ceturtdiena<br><strong>10:00 – 17:30</strong></p>
+                <p>Trešdiena<br><strong>10:00 – 19:00</strong></p>
+                <p>Piektdiena<br><strong>10:00 – 16:00</strong></p>
+                <p>Sestdiena<br><strong>10:00 – 12:00</strong></p>
+                <p>Svētdiena — brīvdiena.</p>
+                <p style="margin-top:8px;">Laiki var nedaudz mainīties — brīvos laikus redzēsiet pieraksta lapā.</p>
             </div>
             <div class="info-block">
                 <h3>📍 Masāžas kabineti</h3>
@@ -1336,10 +1363,6 @@
             </div>
 
         </div>
-
-        <div class="gallery-add-note">
-            📌 <strong>Kā pievienot jaunas foto:</strong> augšupielādē attēlus mapē <code>galerija/</code> GitHub repozitorijā, tad HTML failā pievienojiet jaunu <code>&lt;div class="photo-item"&gt;</code> bloku pēc pēdējā esošā.
-        </div>
     </section>
 
     <!-- ATSAUKSMES -->
@@ -1352,26 +1375,8 @@
                 <span class="fb-icon">📘</span> Lasīt un rakstīt atsauksmes Facebook
             </a>
 
-            <div class="review-samples">
-                <div class="review-card">
-                    <div class="review-stars">★★★★★</div>
-                    <div class="review-text">"Šeit parādīsies Tavu klientu atsauksmes no Facebook lapas. Lūdz savus klientus atstāt vērtējumu pēc vizītes!"</div>
-                    <div class="review-author">— Facebook atsauksme</div>
-                </div>
-                <div class="review-card">
-                    <div class="review-stars">★★★★★</div>
-                    <div class="review-text">"Profesionāla pieeja, jūtams, ka speciālists zina savu darbu. Iesaku visiem, kam ir muguras problēmas."</div>
-                    <div class="review-author">— Anonīms klients</div>
-                </div>
-                <div class="review-card">
-                    <div class="review-stars">★★★★★</div>
-                    <div class="review-text">"Pēc grūtniecības masāžas jutos lieliski. Individuāla pieeja, mierīga atmosfēra. Noteikti atgriezīšos!"</div>
-                    <div class="review-author">— Anonīms klients</div>
-                </div>
-            </div>
-
             <p style="margin-top:1.5rem; font-size:0.85rem; color:#9aa0a6;">
-                💡 Pēc katras vizītes lūdzu klientus atstāt atsauksmi Facebook lapā — tas palīdz citiem atrast mani Google meklētājā.
+                Ja bijāt pie manis uz masāžu, būšu pateicīgs par Jūsu atsauksmi — tā palīdz citiem mani atrast.
             </p>
         </div>
     </section>
@@ -1434,11 +1439,7 @@
         <!-- RAKSTS 1 — Viscerālie tauki -->
         <div class="article-full">
 
-            <!-- Aizstāj zemāk esošo div ar <img src="raksti/visceral-tauki.jpg" ...> pēc foto augšupielādes -->
-            <div class="article-hero-placeholder">
-                <span class="big">💪</span>
-                <span>Pievieno attēlu: raksti/visceral-tauki.jpg</span>
-            </div>
+            <img src="raksti/visceral-tauki.jpg" alt="Viscerālo tauku samazināšana — uzturs, treniņi un miegs" style="width:100%; max-height:380px; object-fit:cover; border-radius:12px; display:block;">
 
             <div class="article-body">
                 <div class="article-meta">
